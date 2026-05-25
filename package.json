@@ -1,0 +1,12 @@
+{
+  "name": "acard-telegram-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot showcasing my services",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.15.0"
+  }
+}
